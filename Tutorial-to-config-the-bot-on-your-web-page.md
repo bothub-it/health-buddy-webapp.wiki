@@ -36,7 +36,7 @@ WebChat.default.init({
 
 The first line in the script is responsible to get the user language. The implementation of the function `detectUserLanguage()` depends on the your web page. So it is not explained here.  
 
-The `selector` property contains the element id of the html that is responsible to render the bot. The `initialPayload` property indicates the initial message send to the bot. In this case, it is the user language. To see more information about other properties, go to the  [push web chat documentation](https://github.com/push-platform/push-webchat) or this [tutorial](https://docs.ilhasoft.mobi/l/en/channels-category/untitled-article-en). 
+The `selector` property contains the element id of the html that is responsible to render the bot. The `initialPayload` property indicates the initial message send to the bot. In this case, it is the user language. To see more information about other properties and how to configure the bot appearance, go to the  [push web chat documentation](https://github.com/push-platform/push-webchat) or this [tutorial](https://docs.ilhasoft.mobi/l/en/channels-category/untitled-article-en). 
 
 If you need to change the bot language without reload the page, you can use the code below:
 
