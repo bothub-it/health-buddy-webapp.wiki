@@ -1,11 +1,17 @@
-To initialize the bot, use the code below:
+First step is load the bot script.
+
+```html
+<script src="https://storage.googleapis.com/push-webchat/widget-latest.js"></script>
+```
+
+After this, to initialize the bot, use the code below:
 
 ```javascript
 const initialPayload = `hello ${this.detectUserLanguage() || 'en'}`;
 WebChat.default.init({
         selector: '#webchat',
         initPayload: initialPayload,
-        channelUuid: 'f2cc9ec6-07f1-407a-8948-ece57761d88e',
+        channelUuid: channelUuid,
         host: 'https://rapidpro.ilhasoft.mobi',
         title: 'HealthBuddy',
         inputTextFieldHint: "Type a question...",
@@ -26,4 +32,22 @@ WebChat.default.init({
           storage: "local"
         },
 });
+```
+
+The first line in the script is responsible to get the user language. The implementation of the function `detectUserLanguage()` depends on the your web page. So it is not explained here.  
+
+The `selector` property contains the element id of the html that is responsible to render the bot. The `initialPayload` property indicates the initial message send to the bot. In this case, it is the user language. To see more information about other properties, go to the  [push web chat documentation](https://github.com/push-platform/push-webchat) or this [tutorial](https://docs.ilhasoft.mobi/l/en/channels-category/untitled-article-en). 
+
+If you need to change the bot language without reload the page, you can use the code below:
+
+```javascript
+const message = `hello ${this.detectUserLanguage() || 'en'}`;
+WebChat.send(message);
+```
+
+And if you need opea or clear the chat bot, use:
+
+```javascript
+WebChat.open();
+WebChat.clear();
 ```
