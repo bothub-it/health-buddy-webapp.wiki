@@ -45,7 +45,7 @@ const message = `hello ${this.detectUserLanguage() || 'en'}`;
 WebChat.send(message);
 ```
 
-And if you need opea or clear the chat bot, use:
+And if you need open or clear the chat bot, use:
 
 ```javascript
 WebChat.open();
