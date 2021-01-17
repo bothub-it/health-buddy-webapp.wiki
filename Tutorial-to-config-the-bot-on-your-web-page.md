@@ -51,3 +51,5 @@ And if you need opea or clear the chat bot, use:
 WebChat.open();
 WebChat.clear();
 ```
+
+In this [repository](https://github.com/bothub-it/health-buddy-widget) you can view how you can configure the bot of Health Buddy and change your appearance.  
